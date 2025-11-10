@@ -110,4 +110,8 @@ function calculateWinner(squares) {
     }
   }
   return null;
+
+  <li key={user.id}>
+  {user.name}: {user.taskCount} tasks left
+</li>
 }
