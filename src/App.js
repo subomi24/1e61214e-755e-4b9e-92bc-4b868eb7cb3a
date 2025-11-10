@@ -74,7 +74,7 @@ export default function Game() {
       description = 'Go to game start';
     }
     return (
-      <li>
+      <li key={move}>
         <button onClick={() => jumpTo(move)}>{description}</button>
       </li>
     );
@@ -110,8 +110,5 @@ function calculateWinner(squares) {
     }
   }
   return null;
-
-  <li key={user.id}>
-  {user.name}: {user.taskCount} tasks left
-</li>
 }
+
